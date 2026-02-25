@@ -1,0 +1,167 @@
+[
+    {
+        "id": 1,
+        "title": "Senior Frontend Developer",
+        "company": "TechCorp Inc.",
+        "location": "New York",
+        "salary": "$120,000 - $150,000",
+        "experience": "Senior",
+        "category": "IT",
+        "description": "We are looking for a Senior Frontend Developer to join our dynamic team. You will be responsible for developing user-facing web applications using modern technologies.",
+        "fullDescription": "As a Senior Frontend Developer at TechCorp, you'll work on cutting-edge web applications using React, TypeScript, and modern CSS frameworks. You'll collaborate with UX designers and backend developers to create exceptional user experiences. Responsibilities include: Developing responsive web applications, Optimizing application performance, Mentoring junior developers, Participating in code reviews."
+    },
+    {
+        "id": 2,
+        "title": "UX/UI Designer",
+        "company": "DesignStudio",
+        "location": "San Francisco",
+        "salary": "$90,000 - $120,000",
+        "experience": "Mid-Level",
+        "category": "Design",
+        "description": "Join our creative team as a UX/UI Designer. Create beautiful and functional designs for web and mobile applications.",
+        "fullDescription": "DesignStudio is seeking a talented UX/UI Designer to create intuitive and visually appealing user interfaces. You'll work closely with product managers and developers to design user-centered solutions. Key responsibilities: Creating wireframes and prototypes, Conducting user research, Designing mobile and web interfaces, Collaborating with cross-functional teams."
+    },
+    {
+        "id": 3,
+        "title": "Full Stack Developer",
+        "company": "StartupXYZ",
+        "location": "Remote",
+        "salary": "$100,000 - $130,000",
+        "experience": "Mid-Level",
+        "category": "IT",
+        "description": "Exciting opportunity for a Full Stack Developer to work on innovative products in a fast-paced startup environment.",
+        "fullDescription": "StartupXYZ is looking for a versatile Full Stack Developer to help build our next-generation platform. You'll work with both frontend and backend technologies to deliver end-to-end solutions. Technologies include: React, Node.js, PostgreSQL, AWS. Responsibilities: Developing full-stack web applications, Designing RESTful APIs, Implementing security best practices, Working in an agile environment."
+    },
+    {
+        "id": 4,
+        "title": "Marketing Manager",
+        "company": "BrandBoost",
+        "location": "London",
+        "salary": "$80,000 - $100,000",
+        "experience": "Senior",
+        "category": "Marketing",
+        "description": "Lead our marketing efforts and drive brand growth. Experience in digital marketing and campaign management required.",
+        "fullDescription": "BrandBoost is seeking an experienced Marketing Manager to lead our marketing initiatives and drive business growth. You'll be responsible for developing and executing comprehensive marketing strategies across multiple channels. Key duties include: Managing digital marketing campaigns, Analyzing marketing metrics, Leading a team of marketers, Developing content strategies."
+    },
+    {
+        "id": 5,
+        "title": "Data Analyst",
+        "company": "DataInsights",
+        "location": "Berlin",
+        "salary": "$70,000 - $90,000",
+        "experience": "Mid-Level",
+        "category": "IT",
+        "description": "Analyze complex datasets and provide actionable insights. Strong SQL and Python skills required.",
+        "fullDescription": "DataInsights is looking for a skilled Data Analyst to help us extract valuable insights from large datasets. You'll work with various data sources and tools to support business decision-making. Responsibilities include: Analyzing business data, Creating dashboards and reports, Building data models, Presenting findings to stakeholders."
+    },
+    {
+        "id": 6,
+        "title": "Product Manager",
+        "company": "InnovateTech",
+        "location": "Tokyo",
+        "salary": "$110,000 - $140,000",
+        "experience": "Senior",
+        "category": "IT",
+        "description": "Drive product strategy and development. Experience in tech product management and agile methodologies preferred.",
+        "fullDescription": "InnovateTech is seeking a Product Manager to lead product development from conception to launch. You'll work closely with engineering, design, and business teams to deliver successful products. Key responsibilities: Defining product strategy, Managing product roadmap, Conducting market research, Working with agile development teams."
+    },
+    {
+        "id": 7,
+        "title": "Graphic Designer",
+        "company": "CreativeAgency",
+        "location": "New York",
+        "salary": "$60,000 - $80,000",
+        "experience": "Mid-Level",
+        "category": "Design",
+        "description": "Create stunning visual content for various media. Proficiency in Adobe Creative Suite required.",
+        "fullDescription": "CreativeAgency is looking for a talented Graphic Designer to create compelling visual content for our clients. You'll work on branding, marketing materials, and digital assets. Responsibilities include: Designing marketing materials, Creating brand identities, Developing digital graphics, Collaborating with creative teams."
+    },
+    {
+        "id": 8,
+        "title": "DevOps Engineer",
+        "company": "CloudTech",
+        "location": "San Francisco",
+        "salary": "$130,000 - $160,000",
+        "experience": "Senior",
+        "category": "IT",
+        "description": "Manage cloud infrastructure and CI/CD pipelines. Experience with AWS and Docker required.",
+        "fullDescription": "CloudTech is seeking a DevOps Engineer to manage our cloud infrastructure and development pipelines. You'll ensure reliable and scalable deployments. Key duties: Managing AWS infrastructure, Implementing CI/CD pipelines, Monitoring system performance, Automating deployment processes."
+    },
+    {
+        "id": 9,
+        "title": "Content Writer",
+        "company": "ContentHub",
+        "location": "Remote",
+        "salary": "$50,000 - $70,000",
+        "experience": "Mid-Level",
+        "category": "Marketing",
+        "description": "Create engaging content for blogs, websites, and social media. Excellent writing skills and SEO knowledge required.",
+        "fullDescription": "ContentHub is looking for a skilled Content Writer to create compelling content across various platforms. You'll work on blog posts, website copy, and social media content. Responsibilities: Writing SEO-optimized content, Creating content calendars, Researching industry topics, Editing and proofreading content."
+    },
+    {
+        "id": 10,
+        "title": "Financial Analyst",
+        "company": "FinanceCorp",
+        "location": "London",
+        "salary": "$75,000 - $95,000",
+        "experience": "Mid-Level",
+        "category": "Finance",
+        "description": "Analyze financial data and provide investment recommendations. CFA certification preferred.",
+        "fullDescription": "FinanceCorp is seeking a Financial Analyst to analyze financial data and support investment decisions. You'll work with various financial models and market data. Key responsibilities: Analyzing financial statements, Building financial models, Preparing investment reports, Conducting market research."
+    },
+    {
+        "id": 11,
+        "title": "Mobile App Developer",
+        "company": "AppWorks",
+        "location": "Berlin",
+        "salary": "$85,000 - $110,000",
+        "experience": "Mid-Level",
+        "category": "IT",
+        "description": "Develop native mobile applications for iOS and Android. Experience with React Native preferred.",
+        "fullDescription": "AppWorks is looking for a Mobile App Developer to create innovative mobile applications. You'll work on both iOS and Android platforms using cross-platform technologies. Responsibilities: Developing mobile applications, Integrating APIs, Optimizing app performance, Testing and debugging apps."
+    },
+    {
+        "id": 12,
+        "title": "HR Manager",
+        "company": "PeopleFirst",
+        "location": "Tokyo",
+        "salary": "$70,000 - $90,000",
+        "experience": "Senior",
+        "category": "Healthcare",
+        "description": "Manage human resources operations and employee relations. Experience in HR management required.",
+        "fullDescription": "PeopleFirst is seeking an HR Manager to oversee our human resources operations. You'll manage recruitment, employee relations, and HR policies. Key duties: Managing recruitment processes, Developing HR policies, Handling employee relations, Conducting performance reviews."
+    },
+    {
+        "id": 13,
+        "title": "Software Tester",
+        "company": "QualityAssure",
+        "location": "New York",
+        "salary": "$65,000 - $85,000",
+        "experience": "Mid-Level",
+        "category": "IT",
+        "description": "Test software applications and ensure quality. Experience with automated testing tools preferred.",
+        "fullDescription": "QualityAssure is looking for a Software Tester to ensure the quality of our software products. You'll perform various testing methodologies. Responsibilities: Writing test cases, Executing manual and automated tests, Reporting bugs, Working with development teams."
+    },
+    {
+        "id": 14,
+        "title": "Sales Representative",
+        company": "SalesPro",
+        "location": "San Francisco",
+        "salary": "$55,000 - $75,000 + Commission",
+        "experience": "Mid-Level",
+        "category": "Marketing",
+        "description": "Drive sales and build client relationships. Experience in B2B sales preferred.",
+        "fullDescription": "SalesPro is seeking a motivated Sales Representative to drive our sales efforts. You'll work with clients to understand their needs and provide solutions. Key responsibilities: Prospecting and qualifying leads, Conducting sales presentations, Negotiating contracts, Managing client relationships."
+    },
+    {
+        "id": 15,
+        "title": "Junior Web Developer",
+        "company": "WebSolutions",
+        "location": "Remote",
+        "salary": "$45,000 - $60,000",
+        "experience": "Fresher",
+        "category": "IT",
+        "description": "Entry-level position for aspiring web developers. Basic knowledge of HTML, CSS, and JavaScript required.",
+        "fullDescription": "WebSolutions is offering an excellent opportunity for a Junior Web Developer to start their career. You'll work on various web projects under guidance. Responsibilities: Developing simple websites, Learning new technologies, Participating in code reviews, Assisting senior developers."
+    }
+]
